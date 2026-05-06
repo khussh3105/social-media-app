@@ -33,28 +33,28 @@ const RightBar = () => {
             <div className="userInfo">
               <img src="https://images.pexels.com/photos/29148928/pexels-photo-29148928.jpeg" alt="" />
               <p>
-                <span>Austin Morgan</span> liked your post
+                <span>Austin Morgan</span>
               </p>
             </div>
-            <span className='time'>1 min ago</span>
+            <span className='act'>liked your post</span>
           </div>
           <div className="user">
             <div className="userInfo">
               <img src="https://images.pexels.com/photos/29148928/pexels-photo-29148928.jpeg" alt="" />
               <p>
-                <span>Austin Morgan</span> commented on your post
+                <span>Austin Morgan</span> 
               </p>
             </div>
-            <span className='time'>1 min ago</span>
+            <span className='act'>commented on your post</span>
           </div>
           <div className="user">
             <div className="userInfo">
               <img src="https://images.pexels.com/photos/29148928/pexels-photo-29148928.jpeg" alt="" />
               <p>
-                <span>Austin Morgan</span> sent you a post
+                <span>Austin Morgan</span> 
               </p>
             </div>
-            <span className='time'>1 min ago</span>
+            <span className='act'>sent you a post</span>
           </div>
         </div>
         <div className="item">

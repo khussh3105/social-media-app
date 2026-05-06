@@ -1,67 +1,65 @@
-.navbar{
+@import "../../styles.scss";
 
+.navbar {
+  @include themify($themes) {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: white;
+    background-color: themed("bg");
+    color: themed("textColor");
     padding: 10px 20px;
     height: 50px;
-    border-bottom: 1px solid lightgray;
+    border-bottom: 1px solid themed("border");
     position: sticky;
     top: 0;
 
-    .left{
+    .left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
 
+      span {
+        font-weight: bold;
+        font-size: 20px;
+        color: themed("logo");
+      }
+      .search {
         display: flex;
         align-items: center;
-        gap: 20px;
+        gap: 10px;
+        border: 1px solid themed("border");
+        border-radius: 5px;
+        padding: 5px;
 
-        span{
-
-            font-weight: bold;
-            font-size: 20px;
-            color: darkblue;
-
+        input {
+          border: none;
+          width: 400px;
+          background-color: transparent;
+          color: themed("textColor");
         }
-        .search{
-
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            border: 1px solid lightgray;
-            border-radius: 5px;
-            padding: 5px;
-
-            input{
-                border: none;
-                width: 400px;
-            }
-        }
+      }
     }
-    .right{
+    .right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
 
+      .user {
         display: flex;
         align-items: center;
-        gap: 20px;
+        gap: 10px;
+        font-weight: 500;
 
-        .user{
-
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            font-weight: 500;
-
-            img{
-
-                width: 30px;
-                height: 30px;
-                border-radius: 50%;
-                object-fit: cover;
-
-            }
-            span{
-                color: black;
-            }
+        img {
+          width: 30px;
+          height: 30px;
+          border-radius: 50%;
+          object-fit: cover;
         }
+        span {
+          color: themed("textColor");
+        }
+      }
     }
+  }
 }

@@ -6,14 +6,21 @@ import Login from "./login/Login";
 import Profile from "./profile/Profile";
 import Register from "./register/Register";
 import { BrowserRouter, Routes, Route, createBrowserRouter, RouterProvider, Outlet, Navigate } from "react-router";
+import "./styles.scss";
+import { useContext } from "react";
+import { DarkModeContext } from "./context/darkModeContext";
 
 function App() {
 
   const currentUser = true;
 
+  const {darkMode} = useContext(DarkModeContext)
+
+  console.log(darkMode)
+
   const Layout = () => {
     return(
-      <div>
+      <div className={`theme-${darkMode ? "dark" : "light"}`}>
         <Navbar />
         <div style={{display:"flex"}}>
           <LeftBar/>
